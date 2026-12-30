@@ -1,0 +1,10 @@
+{
+  "stable": {
+    "version": "0.2.1",
+    "url": "https://github.com/onecreeper/airprobe-firmware/releases/download/v0.2.1/airprobe_dap_unified.bin",
+    "role": "unified-dap",
+    "size": 1174320,
+    "sha256": "0eda7f9c6549c8395d70ca4aaad4ca39f9dcd200899ac8d54abfc0da1a3c793d",
+    "notes": "Unified Wi-Fi DAP + RadioLink P2P runtime-switchable firmware with A/B OTA, dual-band Wi-Fi PMF/WPA3 fix, RGB Studio Option B, and multi-SSID memory."
+  }
+}
